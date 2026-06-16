@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Problem Statement - Aaryan Keni</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 20mm;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        .page {
+            page-break-after: always;
+            position: relative;
+            min-height: 250mm;
+            padding: 20px;
+        }
+        /* Header and Footer styles */
+        .header-line {
+            border-top: 2px solid #8A2BE2;
+            margin-bottom: 20px;
+        }
+        .footer-line {
+            border-top: 2px solid #8A2BE2;
+            margin-top: 20px;
+            padding-top: 10px;
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+        }
+        /* Cover Page */
+        .cover-logo {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cover-logo img {
+            max-width: 250px;
+        }
+        .school-title {
+            text-align: center;
+            color: #4B0082;
+            font-size: 24px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .dept-title {
+            text-align: center;
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+        .report-title {
+            text-align: center;
+            color: #666;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .project-title {
+            background-color: #000;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 50px;
+        }
+        table {
+            width: 60%;
+            margin: 0 auto;
+            border-collapse: collapse;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        td {
+            padding: 10px;
+        }
+        .td-label {
+            background-color: #F8F4FF;
+            color: #4B0082;
+            font-weight: bold;
+            width: 40%;
+        }
+        /* Content Page */
+        .page-header {
+            color: #777;
+            font-size: 12px;
+            margin-bottom: 10px;
+            border-bottom: 2px solid #E6E6FA;
+            padding-bottom: 10px;
+        }
+        .section-title {
+            color: #4B0082;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 30px;
+            border-bottom: 2px solid #E6E6FA;
+            padding-bottom: 5px;
+        }
+        .subsection-title {
+            color: #4B0082;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        ul {
+            margin-top: 10px;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        
+        /* Watermark */
+        .watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            opacity: 0.05;
+            z-index: -1;
+            width: 400px;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- COVER PAGE -->
+    <div class="page">
+        <div class="header-line"></div>
+        
+        <div class="cover-logo">
+            <!-- Used an ITM-like logo placeholder -->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/ITM_University_Logo.png" alt="ITM Skills University" onerror="this.style.display='none';">
+        </div>
+        
+        <div class="school-title">School of Future Tech</div>
+        <div class="dept-title">Department of Computer Science & Engineering</div>
+        
+        <div class="report-title">PROJECT REPORT</div>
+        <div class="project-title">Cubic-Bezier Motion Sandbox</div>
+        
+        <div class="header-line" style="border-top: 1px solid #E6E6FA; width: 80%; margin: 0 auto 30px auto;"></div>
+        
+        <table>
+            <tr>
+                <td class="td-label">Student Name</td>
+                <td>Aaryan Keni</td>
+            </tr>
+            <tr>
+                <td class="td-label">Roll Number</td>
+                <td>15009675197</td>
+            </tr>
+            <tr>
+                <td class="td-label">Course / Branch</td>
+                <td>B.Tech-CSE</td>
+            </tr>
+            <tr>
+                <td class="td-label">Subject</td>
+                <td>React js</td>
+            </tr>
+        </table>
+        
+        <div style="position: absolute; bottom: 20px; width: calc(100% - 40px);">
+            <div class="footer-line">School of Future Tech | June 2026</div>
+        </div>
+    </div>
+
+    <!-- PROBLEM STATEMENT PAGE -->
+    <div class="page">
+        <!-- Watermark -->
+        <img class="watermark" src="https://upload.wikimedia.org/wikipedia/commons/4/4e/ITM_University_Logo.png" alt="Watermark" onerror="this.style.display='none';">
+        
+        <div class="page-header">
+            C u b i c - B e z i e r  M o t i o n  S a n d b o x  —  Project ReportPage
+        </div>
+        
+        <div class="section-title">3. Problem Statement</div>
+        
+        <div class="subsection-title">3.1 Background</div>
+        <p>Modern web applications rely heavily on animations and transitions to improve user experience and provide visual feedback. CSS provides the <code>cubic-bezier()</code> function to create custom easing effects, allowing developers to control the speed and motion of animations. However, understanding and designing cubic Bézier curves can be challenging because the relationship between control point values and the resulting animation behavior is not immediately visible.</p>
+        <p>Most developers rely on predefined easing functions such as <code>ease</code>, <code>ease-in</code>, and <code>ease-out</code>, which limits creativity and precision in motion design. Existing tools often provide static outputs without offering an interactive environment for experimentation, learning, and real-time visualization. Therefore, there is a need for a user-friendly platform that helps developers understand, create, and test custom cubic Bézier motion curves effectively.</p>
+
+        <div class="subsection-title">3.2 Objective</div>
+        <p>The primary objective of the CSS Cubic-Bezier Motion Curve Sandbox is to provide an interactive web-based tool that enables users to create, visualize, and analyze custom CSS easing functions in real time.</p>
+        <p>The specific objectives are:</p>
+        <ul>
+            <li>To provide an interactive SVG-based editor for manipulating cubic Bézier control points.</li>
+            <li>To visualize animation curves dynamically as users modify curve parameters.</li>
+            <li>To generate valid CSS <code>cubic-bezier()</code> code automatically.</li>
+            <li>To allow users to compare custom motion curves with standard easing functions.</li>
+            <li>To provide real-time animation previews demonstrating the effect of selected curves.</li>
+            <li>To enhance understanding of motion design principles through visual experimentation.</li>
+            <li>To create a responsive and user-friendly interface using ReactJS and modern web technologies.</li>
+        </ul>
+
+        <div class="subsection-title">3.3 Scope</div>
+        <p>This project covers the complete front-end implementation of the <strong>CSS Cubic-Bezier Motion Curve Sandbox</strong>, including interactive curve editing, real-time SVG visualization, animation preview panels, easing preset selection, and CSS code generation. The application enables users to customize cubic Bézier control points, instantly observe motion changes, and export production-ready CSS easing functions. The current version operates as a client-side ReactJS application deployed on Vercel, without requiring a backend server or database.</p>
+        
+        <div style="position: absolute; bottom: 20px; width: calc(100% - 40px);">
+            <div class="footer-line">School of Future Tech | C u b i c - B e z i e r  M o t i o n  S a n d b o x  —  | 2025-26</div>
+        </div>
+    </div>
+
+</body>
+</html>
